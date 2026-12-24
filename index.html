@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#02030a">
+<meta name="color-scheme" content="dark">
+<title>Sky0Lab — Je construis pour comprendre</title>
+<meta name="description" content="Sky se forme à l’administration systèmes et réseaux, avec une passion pour la sécurité. Son projet : SkyAI, un assistant pour Windows.">
+<meta property="og:title" content="Sky0Lab — Tu veux connaître mon monde ?">
+<meta property="og:description" content="Je construis pour comprendre. Je vérifie pour progresser.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://sky0lab.github.io/Portfolio/"><meta property="og:image" content="https://sky0lab.github.io/Portfolio/images/apercu.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://sky0lab.github.io/Portfolio/">
+<link rel="icon" type="image/png" href="images/signe.png">
+<link rel="preload" href="polices/space-grotesk-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<noscript><style>#arrivee{display:none}.r{opacity:1!important;transform:none!important}dialog{display:block;position:static;margin:2rem auto}</style></noscript>
+</head>
+<body>
+<a class="saut" href="#accueil" data-t="saut">Aller au contenu</a>
+<canvas id="espace" aria-hidden="true"></canvas>
+<canvas id="objets" aria-hidden="true"></canvas>
+<div id="voile" aria-hidden="true"></div>
+<div id="hublot" aria-hidden="true"></div>
+
+<canvas id="arrivee" aria-hidden="true"></canvas>
+
+<header id="tete">
+  <a class="marque" href="#accueil"><img src="images/signe.png" width="36" height="36" alt=""><span>Sky0Lab</span></a>
+  <nav aria-label="Pages" data-ta="nav">
+    <a href="#moi">Sky</a><a href="#projets" data-t="n.projets">Projets</a><a href="#m2i">M2i</a><a href="#cyber">Cyber</a><a href="#terminal">Terminal</a>
+  </nav>
+  <div class="langues" role="group" aria-label="Langue"><button data-l="fr">FR</button><button data-l="en">EN</button><button data-l="es">ES</button></div>
+</header>
+
+<main>
+<section id="accueil" data-vue="0">
+  <div class="bloc gauche large">
+    <h1 class="r"><span data-t="h.1">Je construis pour comprendre.</span> <em data-t="h.2">Je vérifie pour progresser.</em></h1>
+    <p class="grand r" data-t="h.p">Moi, c’est Sky. Je me forme aux systèmes et réseaux, et la sécurité me passionne.</p>
+    <p class="actions r"><a class="bouton" href="#projets" data-t="h.b1">Voir ce que je construis</a></p>
+  </div>
+</section>
+
+<section id="moi" data-vue="1">
+  <div class="mots" role="group" aria-label="Outils" data-ta="m.g"></div>
+  <div class="bloc gauche">
+    <h2 class="r"><span data-t="m.1">Une reconversion construite</span> <em data-t="m.2">par la pratique.</em></h2>
+    <p class="grand r" data-t="m.p">Sky0Lab est mon espace de travail. J’y apprends en construisant, je note mes essais, et je relie peu à peu les systèmes, la sécurité et l’IA. Je ne maîtrise pas tout. J’apprends tous les jours en faisant ce que je te montre ici.</p>
+    <p class="legende r" aria-live="polite">Choisis un mot.</p><i id="mots-textes" hidden data-tv="m.v" data-tc="m.c" data-tp="m.o" data-vide="Choisis un mot." data-cours="Pratiqué en formation." data-projets="Utilisé dans mes projets."></i>
+  </div>
+</section>
+
+<section id="projets" data-vue="2">
+  <div class="pleine">
+    <h2 class="r"><span data-t="p.1">Trois mondes.</span> <em data-t="p.2">Entre dans celui que tu veux.</em></h2>
+    <div class="mondes"><button class="monde r" type="button" aria-haspopup="dialog"><i class="rond"></i><b data-t="p.ak">Bot Discord</b><span data-t="w.1">Tenir un serveur sans y passer ses soirées</span></button><button class="monde coeur r" type="button" aria-haspopup="dialog"><i class="rond"></i><b>SkyAI</b><span data-t="w.0">Un assistant pour Windows</span></button><button class="monde r" type="button" aria-haspopup="dialog"><i class="rond"></i><b>Portfolio</b><span data-t="w.2">Le site où tu te trouves</span></button></div>
+  </div>
+</section>
+
+<dialog aria-labelledby="d-bot"><h2 id="d-bot" data-t="p.ak">Bot Discord</h2><p class="grand" data-t="p.ap">Salons vocaux qui se créent tout seuls, tickets d’aide, rôles, sondages, modération. Il surveille aussi les réglages de sécurité du serveur et signale ce qui a changé. Il ne punit personne tout seul.</p>
+  <dl><div><dt data-t="d.4">Ce que ça m’apprend</dt><dd data-t="p.aq">Garder les données de chaque serveur séparées, sauvegarder et savoir restaurer, demander le moins de droits possible.</dd></div><div><dt data-t="w.a">Fait avec</dt><dd>Node.js, discord.js, SQLite</dd></div></dl><div class="bas"><button class="fermer" type="button" data-t="w.f">Revenir</button><button class="suivant" type="button" data-t="w.n">Projet suivant</button></div></dialog>
+<dialog aria-labelledby="d-skyai"><p class="mot" data-t="s.k">Ce qui m’empêche de dormir</p><h2 id="d-skyai">SkyAI</h2><p class="grand" data-t="s.p">Un assistant pour Windows. Tu lui parles normalement, il t’aide avec ton PC et avec ce que tu as à faire dessus.</p>
+  <h3 class="titre-u" data-t="s.u">À quoi il sert</h3>
+  <dl class="utile"><div><dt data-t="u.1">Ton PC rame</dt><dd data-t="u.1p">Il cherche ce qui le ralentit et te l’explique simplement.</dd></div><div><dt data-t="u.2">Un document trop long</dt><dd data-t="u.2p">Il le lit, te donne l’essentiel et répond à tes questions.</dd></div><div><dt data-t="u.3">Une erreur s’affiche</dt><dd data-t="u.3p">Il te dit ce qu’elle veut dire et quoi essayer en premier.</dd></div><div><dt data-t="u.4">Tu ne peux pas taper</dt><dd data-t="u.4p">Tu parles, il répond à voix haute.</dd></div><div><dt data-t="u.5">Tu n’as pas Internet</dt><dd data-t="u.5p">L’essentiel continue de marcher, sur ton PC.</dd></div><div><dt data-t="u.6">Tu veux garder la main</dt><dd data-t="u.6p">Avant de changer quelque chose, il te montre et il demande. Tu dis stop, il s’arrête.</dd></div></dl>
+  <dl><div><dt data-t="d.3">Où il en est</dt><dd data-t="d.3p">Je m’en sers, mais il n’est pas terminé. Il utilise un modèle d’IA qui existe déjà. La bêta sera gratuite.</dd></div><div><dt data-t="d.4">Ce que ça m’apprend</dt><dd data-t="d.4p">Découper un gros projet, tester chaque morceau, trouver la cause d’une panne, écrire ce que j’ai compris. J’avance avec des outils d’IA ; les choix restent les miens.</dd></div></dl>
+  <p><a class="lien" href="https://github.com/Sky0Lab/SkyAI" rel="noopener" data-t="s.lien">Lire la présentation de SkyAI</a></p><div class="bas"><button class="fermer" type="button" data-t="w.f">Revenir</button><button class="suivant" type="button" data-t="w.n">Projet suivant</button></div></dialog>
+<dialog aria-labelledby="d-site"><h2 id="d-site">Portfolio</h2><p class="grand" data-t="p.bp">Un voyage dans l’espace, calculé en direct par ton appareil. Aucune vidéo.</p>
+  <dl><div><dt data-t="f.1">Ce qui a servi</dt><dd data-t="f.1p">HTML, CSS et JavaScript, sans framework. WebGL pour les planètes et le trou noir. three.js pour les mots et les objets en 3D.</dd></div><div><dt data-t="f.2">Les images</dt><dd data-t="f.2p">La Terre et ses nuages viennent de la NASA. Les autres mondes sont dessinés par le code.</dd></div><div><dt data-t="f.3">Tes données</dt><dd data-t="f.3p">Pas de cookie, pas de suivi, pas de formulaire. Ta langue et ton choix d’animations restent dans ton navigateur. GitHub héberge le site et reçoit ton adresse IP, comme tout hébergeur.</dd></div><div><dt data-t="f.4">Avec de l’aide</dt><dd data-t="f.4p">Développé avec l’aide de Claude, une IA. Les idées, les choix et la validation sont les miens.</dd></div></dl><p><a class="lien" href="https://github.com/Sky0Lab/Portfolio" rel="noopener" data-t="f.5">Lire la documentation et le code</a></p><div class="bas"><button class="fermer" type="button" data-t="w.f">Revenir</button><button class="suivant" type="button" data-t="w.n">Projet suivant</button></div></dialog>
+
+<section id="m2i" data-vue="3">
+  <div class="bloc gauche large">
+    <p class="mot r" data-t="i.k">M2i, formation en cours</p>
+    <h2 class="r"><span data-t="i.1">Administrateur</span> <em data-t="i.2">d’infrastructures sécurisées.</em></h2>
+    <p class="grand r" data-t="i.p">Faire tourner les serveurs et les réseaux d’une entreprise, et les protéger. C’est le métier que j’apprends.</p>
+    <ul class="grille r">
+      <li><h3 data-t="i.a">Réseaux</h3><p data-t="i.ap">Adresses IP, routage, DNS. Comprendre pourquoi deux machines ne se parlent pas.</p></li>
+      <li><h3>Windows Server</h3><p data-t="i.bp">Installer un serveur, choisir ses rôles, le garder en état.</p></li>
+      <li><h3>Active Directory</h3><p data-t="i.cp">Un domaine, des comptes, des groupes, et les bons droits aux bonnes personnes.</p></li>
+      <li><h3 data-t="i.d">Gestion de projet</h3><p data-t="i.dp">Cadrer un besoin, découper le travail, tenir un planning.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="cyber" data-vue="4">
+  <div class="bloc droite">
+    <p class="mot r" data-t="y.k">Cybersecurity Essentials, validé chez Jedha</p>
+    <h2 class="r"><span data-t="y.1">Trois portes d’entrée,</span> <em data-t="y.2">et comment les fermer.</em></h2>
+    <p class="grand r" data-t="y.p">Un audit complet sur le serveur d’une entreprise fictive, sans aucune information au départ.</p>
+    <ol class="etapes">
+      <li class="r"><h3 data-t="y.a">Repérer</h3><p data-t="y.ap">Un scan Nmap : quatre services ouverts, dont deux sites web.</p></li>
+      <li class="r"><h3 data-t="y.b">Entrer</h3><p data-t="y.bp">Une clé SSH oubliée sur un FTP anonyme, une injection de commandes, une injection SQL.</p></li>
+      <li class="r"><h3 data-t="y.c">Mesurer</h3><p data-t="y.cp">Élévation de privilèges avec sudo et un binaire SUID : deux accès sur trois menaient à root.</p></li>
+      <li class="r"><h3 data-t="y.d">Corriger</h3><p data-t="y.dq">J’ai classé les failles par gravité et écrit quoi réparer en premier.</p></li>
+    </ol>
+    <p class="fin-note r" data-t="y.dp">Fait avec Nmap et Kali Linux. Le rapport reste privé, exprès.</p>
+  </div>
+</section>
+
+<section id="terminal" data-vue="5">
+  <div class="pleine">
+    <div class="titre">
+      <h2 class="r"><span data-t="c.1">Observer ne suffit pas.</span> <em data-t="c.2">Il faut pouvoir explorer.</em></h2>
+      <p class="grand r" data-t="c.p">Une machine Linux inventée pour toi. Trois drapeaux y sont cachés, sur des choses que j’ai apprises. Tape <code>mission</code>.</p>
+    </div>
+    <div class="portable r"><div class="flotte"><div class="corps"><div class="ecran" id="ecran">
+      <div class="barre"><img src="images/signe.png" width="16" height="16" alt=""><b>sky@skylab: ~</b><span aria-hidden="true"><u></u><u></u><u></u></span></div>
+      <div class="sortie" role="log" aria-live="polite" tabindex="0"></div>
+      <form autocomplete="off"><label for="cmd"><span class="p1">┌──(<b>sky㉿skylab</b>)-[<i>~</i>]</span><span class="p2">└─<b>$</b></span></label><input id="cmd" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-label="Commande" data-ta="c.cmd"></form>
+      <div class="touches"><button>mission</button><button>ls -la</button><button>nmap 10.10.10.5</button><button>help</button></div>
+      <div class="taches"><small data-t="c.sim">Simulation. Rien ne touche ton appareil.</small><span aria-hidden="true"><img src="images/signe.png" width="20" height="20" alt=""><i></i><i class="la"></i><i></i></span></div>
+    </div><div class="base" aria-hidden="true"><div class="clavier"></div><b></b></div></div></div></div>
+  </div>
+</section>
+
+<section id="fin" data-vue="6">
+  <div class="bloc centre">
+    <h2 class="r"><span data-t="z.1">L’archive s’arrête ici.</span> <em data-t="z.2">La progression continue.</em></h2>
+    <p class="actions r"><a class="bouton" href="https://github.com/Sky0Lab" rel="noopener" data-t="z.b">Me suivre sur GitHub</a><button class="lien" id="tomber" data-t="z.t">Continue de défiler, on repart</button></p>
+    <p class="pied r" data-t="z.v">Aucun cookie, aucun suivi. Images de la Terre : NASA.</p>
+    <p class="pied"><button class="lien" id="animer" data-t="h.an">Couper les animations</button><span hidden data-t="h.on">Remettre les animations</span></p>
+  </div>
+</section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
